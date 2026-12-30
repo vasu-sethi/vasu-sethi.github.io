@@ -3,67 +3,86 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vasu Sethi | AI/ML, LLMs, Edge IoT &amp; 5G Systems Portfolio</title>
+  <title>Vasu Sethi | CSE Graduate &bull; AI/ML, LLMs, Edge IoT &amp; 5G Systems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
+  <div id="scroll-progress" class="scroll-progress"></div>
+
   <!-- NAVBAR -->
   <nav class="navbar">
     <div class="container nav-inner">
-      <a href="#top" class="brand">VASU SETHI</a>
+      <a href="#top" class="brand">
+        <span class="brand-mark">VS</span>
+        <span>VASU SETHI</span>
+      </a>
       <ul class="nav-links">
         <li><a href="#skills">Skills</a></li>
-        <li><a href="#systems">Systems &amp; Research</a></li>
+        <li><a href="#systems">Systems</a></li>
         <li><a href="#experience">Experience</a></li>
-        <li><a href="#publications">Publications</a></li>
         <li><a href="#credentials">Credentials</a></li>
-        <li><a href="#vault">Verified Vault</a></li>
+        <li><a href="#contact">Email &amp; Book</a></li>
+        <li><a href="#vault">Vault</a></li>
       </ul>
       <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">&#9788;</button>
         <a href="https://github.com/vasu-sethi" target="_blank" rel="noopener" class="btn btn-outline btn-sm">GitHub</a>
         <a href="docs/Vasu_Sethi_Resume.pdf" class="btn btn-primary btn-sm" download>Resume (PDF)</a>
-        <a href="docs/Vasu_Sethi_Resume.docx" class="btn btn-outline btn-sm" download>Word</a>
       </div>
     </div>
   </nav>
 
-  <!-- HERO -->
+  <!-- HERO WITH LIVE CANVAS -->
   <header id="top" class="hero">
+    <canvas id="bg-canvas"></canvas>
+    <div class="hero-glow g1"></div>
+    <div class="hero-glow g2"></div>
+
     <div class="container">
       <div class="hero-grid">
         <div>
           <div class="status-pill">
-            <span class="status-dot"></span>
-            Available for 6-Month Software / Applied AI Internships (Amazon, HCL &amp; Big Tech)
+            <span class="pulse-dot"></span>
+            B.Tech CSE &rsquo;26 (9.3 CGPA) &bull; Open to Amazon, HCL &amp; Big Tech Roles
           </div>
-          <h1>Vasu Sethi</h1>
-          <div class="hero-subtitle">AI/ML, LLM Systems, Edge IoT &amp; 5G Use-Case Engineering</div>
+          <h1><span class="gradient-text">Vasu Sethi</span></h1>
+          <div class="typing-line">
+            <span class="mono">&gt;_</span>
+            <span id="typed-role">AI/ML &amp; Explainable AI Engineer</span>
+            <span class="cursor-blink"></span>
+          </div>
           <p class="hero-summary">
-            B.Tech Computer Science &amp; Engineering graduate (<strong>9.3 CGPA</strong>, BVCOE New Delhi) and
-            <strong>Project Assistant at IIT Jammu&rsquo;s 5G Use Case Lab</strong> (MeitY 100 5G Labs Initiative).
-            Experienced in building end-to-end <strong>Explainable AI (XAI)</strong>, <strong>Retrieval-Augmented Generation (RAG)</strong>,
-            live <strong>5G/MEC IoT fault diagnostics</strong>, and <strong>360&deg; WebXR digital twins</strong>.
+            Computer Science &amp; Engineering graduate building production-oriented <strong>Explainable AI (XAI)</strong>,
+            <strong>Retrieval-Augmented Generation (RAG)</strong>, live <strong>5G/MEC IoT fault diagnostics</strong>, and
+            <strong>360&deg; WebXR digital twins</strong> as Project Assistant at <strong>IIT Jammu&rsquo;s 5G Use Case Lab</strong>
+            (MeitY 100 5G Labs Initiative).
           </p>
           <div class="hero-cta">
-            <a href="docs/Vasu_Sethi_Resume.pdf" class="btn btn-primary" download>Download Resume (PDF)</a>
+            <a href="#contact" class="btn btn-primary">Email / Book Meeting</a>
+            <a href="docs/Vasu_Sethi_Resume.pdf" class="btn btn-outline" download>Resume (PDF)</a>
             <a href="https://github.com/vasu-sethi" target="_blank" rel="noopener" class="btn btn-outline">GitHub (@vasu-sethi)</a>
-            <a href="https://drive.google.com/drive/folders/1C5WkudvHJwJlMZkgzSCwqf9qLDBd0D6P?usp=drive_link" target="_blank" rel="noopener" class="btn btn-outline">Verified Documents Vault</a>
             <a href="https://www.linkedin.com/in/vasu-sethi-83b876309/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
           </div>
           <div class="hero-contact">
             <span><strong>Phone:</strong> +91-9070862806</span>
-            <span><strong>Email:</strong> <a href="mailto:vasusethi882004@gmail.com">vasusethi882004@gmail.com</a></span>
+            <span><strong>Inbox:</strong> <a href="mailto:vasusethi882004@gmail.com">vasusethi882004@gmail.com</a></span>
             <span><strong>Location:</strong> Jammu &amp; New Delhi, India</span>
           </div>
         </div>
 
         <div class="hero-photo-wrap">
-          <div class="hero-photo-card" data-zoomable data-caption="Vasu Sethi — Computer Science &amp; Engineering (Batch of 2026) | IIT Jammu 5G Use Case Lab">
+          <div class="hero-photo-card" data-zoomable data-caption="Vasu Sethi — B.Tech CSE Graduate (2026) | Project Assistant, IIT Jammu 5G Use Case Lab">
             <img src="assets/vasu-portrait.jpg" alt="Vasu Sethi Portrait" />
-            <div class="hero-photo-caption">
-              <strong>Vasu Sethi</strong>
-              <span>IIT Jammu 5G Lab &bull; B.Tech CSE (2026)</span>
+            <div class="hero-hud">
+              <div>
+                <strong>Vasu Sethi</strong>
+                <span>IIT Jammu 5G Lab &bull; CSE &rsquo;26</span>
+              </div>
+              <span class="hud-badge">ONLINE</span>
             </div>
           </div>
         </div>
@@ -71,19 +90,19 @@
 
       <!-- SNAPSHOT METRICS STRIP -->
       <div class="snapshot-strip">
-        <div class="snap-card">
+        <div class="snap-card reveal">
           <div class="snap-value">4 IIT Jammu Stints</div>
-          <div class="snap-label">Current 5G Lab Project Assistant + 3 Research Internships (CSE &amp; EE)</div>
+          <div class="snap-label">5G Use Case Lab Project Assistant + 3 Research Internships (CSE &amp; EE)</div>
         </div>
-        <div class="snap-card">
+        <div class="snap-card reveal">
           <div class="snap-value">Springer LNNS</div>
-          <div class="snap-label">Top 20% Accepted Paper at ICDAM-2026 + NCI-TIDE 2025 Presentation</div>
+          <div class="snap-label">Top 20% Accepted Paper (ICDAM-2026) + NCI-TIDE 2025 Presentation</div>
         </div>
-        <div class="snap-card">
+        <div class="snap-card reveal">
           <div class="snap-value">GATE 2026 (DA &amp; CS)</div>
           <div class="snap-label">Data Science &amp; AI: AIR 4134 &bull; Computer Science &amp; IT: AIR 15159</div>
         </div>
-        <div class="snap-card">
+        <div class="snap-card reveal">
           <div class="snap-value">9.3 / 10.0 CGPA</div>
           <div class="snap-label">B.Tech CSE (May 2026) + Dual Gold Medals at PINNACLE-2026</div>
         </div>
@@ -94,30 +113,30 @@
   <!-- CORE SKILLS -->
   <section id="skills" class="section">
     <div class="container">
-      <div class="section-head">
+      <div class="section-head reveal">
         <div>
-          <div class="section-kicker">Technical Stack</div>
-          <h2>Core Engineering &amp; Research Capabilities</h2>
+          <div class="section-kicker">// 01. Engineering Stack</div>
+          <h2>Core CSE &amp; Applied AI Capabilities</h2>
         </div>
-        <p class="section-desc">Balanced across software engineering fundamentals, modern ML/LLM architectures, and embedded 5G/MEC hardware integration.</p>
+        <p class="section-desc">Bridging core Computer Science fundamentals with modern LLM/XAI architectures and real-world 5G/MEC edge hardware.</p>
       </div>
 
       <div class="skills-grid">
-        <div class="skill-card">
+        <div class="skill-card reveal">
           <h3>Languages &amp; Core CS</h3>
           <div class="chip-wrap">
             <span class="chip">Python</span>
             <span class="chip">C++</span>
             <span class="chip">C</span>
             <span class="chip">SQL (MySQL)</span>
-            <span class="chip">HTML / CSS</span>
+            <span class="chip">HTML / CSS / JS</span>
             <span class="chip">Java (Basic)</span>
             <span class="chip">Data Structures &amp; Algorithms</span>
-            <span class="chip">OOP</span>
+            <span class="chip">Object-Oriented Design</span>
             <span class="chip">Probability &amp; Statistics</span>
           </div>
         </div>
-        <div class="skill-card">
+        <div class="skill-card reveal">
           <h3>AI, ML, LLMs &amp; Explainable AI</h3>
           <div class="chip-wrap">
             <span class="chip">PyTorch</span>
@@ -131,7 +150,7 @@
             <span class="chip">Graph Neural Networks</span>
           </div>
         </div>
-        <div class="skill-card">
+        <div class="skill-card reveal">
           <h3>5G, MEC, Edge IoT &amp; WebXR</h3>
           <div class="chip-wrap">
             <span class="chip">5G Core / CPE &amp; MEC Testbeds</span>
@@ -143,7 +162,7 @@
             <span class="chip">360&deg; VR Digital Twins (AjnaLens XR)</span>
           </div>
         </div>
-        <div class="skill-card">
+        <div class="skill-card reveal">
           <h3>Retrieval, Parsing &amp; Dev Tools</h3>
           <div class="chip-wrap">
             <span class="chip">Tree-sitter (AST Chunking)</span>
@@ -151,7 +170,7 @@
             <span class="chip">Matryoshka Embeddings &amp; ANN</span>
             <span class="chip">Hugging Face</span>
             <span class="chip">Linux</span>
-            <span class="chip">Git</span>
+            <span class="chip">Git &amp; GitHub</span>
             <span class="chip">Jupyter &amp; Google Colab</span>
             <span class="chip">Wandbox API</span>
           </div>
@@ -163,10 +182,10 @@
   <!-- FLAGSHIP SYSTEMS & RESEARCH -->
   <section id="systems" class="section section-alt">
     <div class="container">
-      <div class="section-head">
+      <div class="section-head reveal">
         <div>
-          <div class="section-kicker">Systems &amp; Prototypes</div>
-          <h2>Flagship Engineering &amp; Research Work</h2>
+          <div class="section-kicker">// 02. Deployed Systems &amp; Research</div>
+          <h2>Flagship Engineering Work</h2>
         </div>
         <div class="filter-bar">
           <button class="filter-btn active" data-filter="all">All Systems</button>
@@ -178,15 +197,15 @@
 
       <div class="projects-stack">
 
-        <!-- SYSTEM 1: 5G IoT + AjnaLens XR -->
-        <article class="project-card" data-tags="iot-xr">
+        <!-- SYSTEM 1 -->
+        <article class="project-card reveal" data-tags="iot-xr">
           <div class="project-media">
             <div class="media-stage" data-zoomable>
-              <img src="assets/vr-sensor-room-journey.jpg" alt="Live Sensor Room 360° VR Journey View (Sensors, Mega, Pi, 5G, Server)" />
+              <img src="assets/vr-sensor-room-journey.jpg" alt="Live Sensor Room 360° VR Journey View" />
             </div>
             <div class="media-caption">
               <span class="media-caption-text">Live Sensor Room: 360&deg; 5-Station Journey (Sensors &rarr; Mega &rarr; Pi &rarr; 5G &rarr; Server)</span>
-              <span>Click image to zoom</span>
+              <span>Zoom</span>
             </div>
             <div class="media-tabs">
               <button class="media-tab active" data-src="assets/vr-sensor-room-journey.jpg" data-caption="Live Sensor Room: 360&deg; 5-Station Journey (Sensors &rarr; Mega &rarr; Pi &rarr; 5G &rarr; Server)">360&deg; Journey</button>
@@ -204,16 +223,16 @@
               <h3>IoT Sensor vs. Network Fault Diagnostics &amp; 360&deg; VR Digital Twin</h3>
               <div class="project-org">5G Use Case Lab (MeitY 100 5G Labs Initiative) &bull; IIT Jammu</div>
               <ul class="project-points">
-                <li><strong>Edge Fault Isolation:</strong> Deployed on a live 5G path connecting <strong>Arduino Mega 2560</strong> multi-sensor hubs (AHT25, NPK soil, TDS water, LDR) and a <strong>Raspberry Pi 3B+</strong> edge node to distinguish broken sensors (<code>SENSOR_FAULT</code>) from dropped 5G links (<code>LINK_DEGRADED</code>) using sliding-window checks and 1 Hz probes.</li>
-                <li><strong>Outage Resilience &amp; Weak-Link Telemetry:</strong> Engineered ring-buffer store-and-forward replay (paced and burst) plus zero-overhead RTT monitoring to catch partial packet loss and latency spikes before total blackout.</li>
-                <li><strong>AjnaLens XR 360&deg; Soil &amp; IoT Digital Twin:</strong> Built the immersive 360&deg; <em>Live Sensor Room</em> featuring a 5-station journey, Temperature/Soil/Water 3D environments, six real-time plotted charts with fault markers, Smooth/Low-detail optimization, and AjnaLens laser-pointer / thumbstick headset controls.</li>
+                <li><strong>Edge Fault Isolation:</strong> Built on a live 5G path connecting <strong>Arduino Mega 2560</strong> multi-sensor hubs (AHT25, NPK soil, TDS water, LDR) and a <strong>Raspberry Pi 3B+</strong> edge node to isolate sensor faults (<code>SENSOR_FAULT</code>) from 5G link drops (<code>LINK_DEGRADED</code>).</li>
+                <li><strong>Outage Resilience &amp; Weak-Link Telemetry:</strong> Engineered ring-buffer store-and-forward replay (paced &amp; burst) plus zero-overhead RTT monitoring for early degraded-link detection.</li>
+                <li><strong>AjnaLens XR 360&deg; Soil &amp; IoT Digital Twin:</strong> Built the 360&deg; <em>Live Sensor Room</em> with a 5-station journey, Temperature/Soil/Water environments, six real-time charts, Smooth/Low-detail mode, and AjnaLens laser-pointer &amp; thumbstick controls.</li>
               </ul>
               <details class="metrics-drawer">
                 <summary>View 5G Lab Testbed Evaluation Results</summary>
-                <p><strong>0.97 macro-F1</strong> (vs. 0.60 ping-only &amp; 0.57 receiver-only) across 18 injected faults with <strong>0 false alarms</strong> over 2,901 s; store-and-forward lifted delivery from <strong>81.9% to ~100%</strong> (3,388/3,388 readings; 10&times; faster burst replay); live digital twin flagged faults in ~10 s across <strong>15/15</strong> tests; RTT weak-link detector caught <strong>54%&ndash;100%</strong> of degraded episodes across 21 runs at <strong>1.4%</strong> false alarm rate.</p>
+                <p><strong>0.97 macro-F1</strong> (vs. 0.60 ping-only &amp; 0.57 receiver-only) across 18 injected faults with <strong>0 false alarms</strong> over 2,901 s; store-and-forward lifted delivery from <strong>81.9% to ~100%</strong> (3,388/3,388 readings; 10&times; faster burst replay); digital twin flagged faults in ~10 s across <strong>15/15</strong> tests; RTT weak-link detector caught <strong>54%&ndash;100%</strong> of degraded episodes at <strong>1.4%</strong> false alarm rate.</p>
               </details>
             </div>
-            <div class="project-footer" style="justify-content: space-between; align-items: center;">
+            <div class="project-footer">
               <div class="chip-wrap">
                 <span class="chip">Raspberry Pi 3B+</span>
                 <span class="chip">Arduino Mega</span>
@@ -228,19 +247,19 @@
           </div>
         </article>
 
-        <!-- SYSTEM 2: AEGIS-XAI -->
-        <article class="project-card" data-tags="xai-cv">
+        <!-- SYSTEM 2 -->
+        <article class="project-card reveal" data-tags="xai-cv">
           <div class="project-media">
             <div class="media-stage" data-zoomable>
               <img src="assets/aegis-xai-dashboard.jpg" alt="AEGIS-XAI Live RTSP Operator Dashboard" />
             </div>
             <div class="media-caption">
               <span class="media-caption-text">AEGIS-XAI Live RTSP Operator Dashboard with Signal Explainability</span>
-              <span>Click image to zoom</span>
+              <span>Zoom</span>
             </div>
             <div class="media-tabs">
               <button class="media-tab active" data-src="assets/aegis-xai-dashboard.jpg" data-caption="AEGIS-XAI Live RTSP Operator Dashboard with Signal Explainability">Live Dashboard</button>
-              <button class="media-tab" data-src="assets/aegis-xai-architecture.jpg" data-caption="End-to-End Tripartite Perception, Semantic Grounding &amp; Multi-Cue Fusion">System Architecture</button>
+              <button class="media-tab" data-src="assets/aegis-xai-architecture.jpg" data-caption="End-to-End Tripartite Perception, Semantic Grounding &amp; Multi-Cue Fusion">Architecture</button>
               <button class="media-tab" data-src="assets/aegis-xai-fusion-pipeline.png" data-caption="RTSP Perception Channels &amp; Linear Fusion Decision Rule">Fusion Pipeline</button>
             </div>
           </div>
@@ -255,38 +274,36 @@
               <h3>AEGIS-XAI: Explainable Action &amp; Scene Analyser</h3>
               <div class="project-org">5G Use Case Lab (MeitY 100 5G Labs Initiative) &bull; IIT Jammu</div>
               <ul class="project-points">
-                <li><strong>Tripartite Real-Time Perception:</strong> Built a multi-channel RTSP video pipeline running parallel <strong>YOLO11n</strong> subject/hand detection, <strong>YOLO11n-Pose</strong> 17-keypoint kinematics, and <strong>MobileNetV3-L</strong> scene risk scoring.</li>
-                <li><strong>Semantic Grounding &amp; Calibrated Scoring:</strong> Paired frozen foundation encoders (<strong>CLIP ViT-L/14</strong>, <strong>SigLIP 2</strong>, <strong>VideoMAE</strong>) with a lightweight 0.7M-parameter temporal head, conformal alarm-budget calibration, and <strong>InternVL3-2B</strong> VLM verification.</li>
-                <li><strong>Operator Explainability Dashboard:</strong> Synthesizes scene, held-object, and pose-action cues via a transparent linear fusion rule (<code>a = 0.5s + 0.3o + 0.2c</code>) with live signal contribution bars and audit logs.</li>
+                <li><strong>Tripartite Real-Time Perception:</strong> Built a live RTSP stream pipeline running parallel <strong>YOLO11n</strong> detection, <strong>YOLO11n-Pose</strong> 17-keypoint kinematics, and <strong>MobileNetV3-L</strong> scene risk scoring.</li>
+                <li><strong>Semantic Grounding &amp; Calibrated Scoring:</strong> Combined frozen foundation encoders (<strong>CLIP ViT-L/14</strong>, <strong>SigLIP 2</strong>, <strong>VideoMAE</strong>) with conformal alarm-budget calibration and <strong>InternVL3-2B</strong> VLM verification.</li>
+                <li><strong>Operator Explainability Dashboard:</strong> Fuses scene, held-object, and pose-action signals via a transparent linear rule (<code>a = 0.5s + 0.3o + 0.2c</code>) with live contribution bars.</li>
               </ul>
               <details class="metrics-drawer">
                 <summary>View UCF-Crime Benchmark &amp; Runtime Profile</summary>
-                <p>Reached <strong>0.852 pooled AUC</strong> and <strong>0.709 within-video AUC</strong> on the official UCF-Crime split (1,610 train / 290 test videos; 5-seed paired bootstrap), and <strong>0.865 pooled AUC</strong> on a 4-class CLIP-L/14 + VideoMAE pilot. Live operator prototype profiled at <strong>27.6 FPS</strong> (31.9 ms median pipeline latency) on an NVIDIA T1000 8 GB GPU (~2.0 GB VRAM, 3.7% CPU).</p>
+                <p>Reached <strong>0.852 pooled AUC</strong> and <strong>0.709 within-video AUC</strong> on the official UCF-Crime split (1,610 train / 290 test videos; 5-seed paired bootstrap), and <strong>0.865 pooled AUC</strong> on a 4-class CLIP-L/14 + VideoMAE pilot. Live RTSP prototype profiled at <strong>27.6 FPS</strong> (31.9 ms median pipeline latency) on an NVIDIA T1000 8 GB GPU.</p>
               </details>
             </div>
-            <div class="project-footer" style="justify-content: space-between; align-items: center;">
+            <div class="project-footer">
               <div class="chip-wrap">
                 <span class="chip">YOLO11 &amp; Pose</span>
                 <span class="chip">CLIP ViT-L/14</span>
                 <span class="chip">VideoMAE / SigLIP 2</span>
                 <span class="chip">MobileNetV3-L</span>
               </div>
-              <div>
-                <a href="https://drive.google.com/file/d/1jgN_5aeAMsg8TRDqln5PQJ6Fn2Effzyb/view?usp=drive_link" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Technical Report</a>
-              </div>
+              <a href="https://drive.google.com/file/d/1jgN_5aeAMsg8TRDqln5PQJ6Fn2Effzyb/view?usp=drive_link" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Technical Report</a>
             </div>
           </div>
         </article>
 
-        <!-- SYSTEM 3: RAG-LLMJCG -->
-        <article class="project-card" data-tags="llm-rag xai-cv">
+        <!-- SYSTEM 3 -->
+        <article class="project-card reveal" data-tags="llm-rag xai-cv">
           <div class="project-media">
             <div class="media-stage" data-zoomable>
               <img src="assets/rag-llmjcg-workflow.png" alt="RAG-LLMJCG Hierarchical Retrieval &amp; Targeted Neural Repair Workflow" />
             </div>
             <div class="media-caption">
               <span class="media-caption-text">RAG-LLMJCG: AST Knowledge Base, CHANNS Retrieval, BiC Judge &amp; LIDS Repair</span>
-              <span>Click image to zoom</span>
+              <span>Zoom</span>
             </div>
           </div>
 
@@ -301,21 +318,21 @@
               <div class="project-org">Dept. of CSE, IIT Jammu (Dec 2025 &ndash; Jun 2026 &bull; Supervisor: Dr. Shaifu Gupta)</div>
               <ul class="project-points">
                 <li><strong>Syntax-Aware Knowledge Base:</strong> Replaced naive text splitting with <strong>Tree-sitter AST chunking</strong> and 1536D <code>jina-code-embeddings-1.5b</code> vectors indexed in <strong>ChromaDB</strong> over a curated 5,741-record C++ defect dataset.</li>
-                <li><strong>GNN-Refined Hierarchical Retrieval (CHANNS):</strong> Compressed embeddings to 128D Matryoshka representations clustered via a Graph Neural Network for fast domain-scoped retrieval.</li>
-                <li><strong>Closed-Loop Diagnosis &amp; Repair:</strong> Combined <strong>Magicoder-S-CL-7B</strong> generation, a fine-tuned <strong>GraphCodeBERT</strong> binary hallucination judge (BiC), <strong>DeepLIFT + Layerwise IG</strong> line-level localization (LIDS), and targeted neural repair with <strong>Qwen2.5-Coder-7B-Instruct</strong>.</li>
+                <li><strong>GNN-Refined Hierarchical Retrieval (CHANNS):</strong> Compressed embeddings to 128D Matryoshka vectors clustered via a Graph Neural Network for fast domain-scoped retrieval.</li>
+                <li><strong>Closed-Loop Diagnosis &amp; Repair:</strong> Combined <strong>Magicoder-S-CL-7B</strong>, a fine-tuned <strong>GraphCodeBERT</strong> binary judge (BiC), <strong>DeepLIFT + Layerwise IG</strong> line localization (LIDS), and targeted repair with <strong>Qwen2.5-Coder-7B-Instruct</strong>.</li>
               </ul>
               <details class="metrics-drawer">
                 <summary>View Empirical Gains</summary>
                 <p>CHANNS delivered a <strong>1.52&times; retrieval speedup</strong> (0.0392 s vs. 0.0594 s). BiC achieved <strong>94.96% accuracy</strong> (0.9701 F1); LIDS reached <strong>100% WDS</strong> and <strong>0.604 NDCG@5</strong>; end-to-end RAG-LLMJCG advanced <strong>Pass@1 from 13.51% to 40.54%</strong> (+172.73% relative improvement) and achieved <strong>66.22% Functional Success</strong>.</p>
               </details>
             </div>
-            <div class="project-footer" style="justify-content: space-between; align-items: center;">
+            <div class="project-footer">
               <div class="chip-wrap">
                 <span class="chip">Tree-sitter AST</span>
                 <span class="chip">ChromaDB</span>
                 <span class="chip">GNN / CHANNS</span>
                 <span class="chip">GraphCodeBERT</span>
-                <span class="chip">DeepLIFT + IG</span>
+                <span class="chip">Qwen2.5-Coder</span>
               </div>
               <div style="display: flex; gap: 6px;">
                 <a href="https://drive.google.com/file/d/1bGg7cEG-GtVuQQRpUiXiei2IIgd-HYnz/view?usp=drive_link" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Draft PDF</a>
@@ -329,12 +346,12 @@
 
       <!-- COMPACT RESEARCH ROW -->
       <div class="dual-grid" style="margin-top: 22px;">
-        <div class="info-card">
+        <div class="info-card reveal">
           <h3>Low-Resource Dogri NMT (Springer LNNS, ICDAM-2026)</h3>
           <div class="meta">Research Intern &amp; First Author &bull; IIT Jammu &amp; BVCOE</div>
           <p>Curated low-resource Dogri corpora for LLMs and evaluated Google T5, mT5, IndicTrans2, and distilled IndicTrans2 using LoRA fine-tuning. An ensemble of Google mT5 + LoRA-tuned IndicTrans2 achieved <strong>30.92 BLEU</strong> and <strong>60.23 chrF</strong> (Top 20% acceptance).</p>
         </div>
-        <div class="info-card">
+        <div class="info-card reveal">
           <h3>Underwater Object Detection &amp; Smartphone PPG Monitoring</h3>
           <div class="meta">IIT Jammu (Dept. of EE) &amp; NCI-TIDE 2025 Presentation</div>
           <p>Built custom annotated underwater video datasets for deep-learning fish detection and health classification (Score: 98/100 at IIT Jammu), and developed a sensor-free fingertip smartphone PPG heart-rate estimation model presented at NCI-TIDE 2025.</p>
@@ -343,18 +360,18 @@
     </div>
   </section>
 
-  <!-- EXPERIENCE & MILESTONE GALLERY -->
+  <!-- EXPERIENCE & GALLERY -->
   <section id="experience" class="section">
     <div class="container">
-      <div class="section-head">
+      <div class="section-head reveal">
         <div>
-          <div class="section-kicker">Career &amp; Research Progression</div>
-          <h2>Experience &amp; Lab Milestones</h2>
+          <div class="section-kicker">// 03. Experience &amp; Milestones</div>
+          <h2>Research &amp; Engineering Timeline</h2>
         </div>
       </div>
 
       <div class="timeline">
-        <div class="tl-item">
+        <div class="tl-item reveal">
           <div class="tl-top">
             <h3>Project Assistant &mdash; 5G Use Case Lab (MeitY 100 5G Labs Initiative), IIT Jammu</h3>
             <span class="tl-date">2026 &ndash; Present</span>
@@ -367,30 +384,30 @@
           </p>
         </div>
 
-        <div class="tl-item">
+        <div class="tl-item reveal">
           <div class="tl-top">
             <h3>Research Intern (Paid: &#8377;15,000/month) &mdash; Dept. of CSE, IIT Jammu</h3>
             <span class="tl-date">Dec 2025 &ndash; Jun 2026</span>
           </div>
           <div class="tl-sub">Supervisor: Dr. Shaifu Gupta &bull; Offline (6 Months)</div>
           <p>Designed and implemented RAG-LLMJCG for explainability-guided hallucination mitigation in LLM-generated C++ code using Tree-sitter AST chunking, CHANNS retrieval, GraphCodeBERT, DeepLIFT/IG, and Qwen2.5-Coder.
-            <a href="https://drive.google.com/file/d/1tc6bHI6zas-VlFZdXayf7ErXarrMvCAf/view?usp=drive_link" target="_blank" rel="noopener">[Internship Certificate]</a> &bull;
+            <a href="https://drive.google.com/file/d/1tc6bHI6zas-VlFZdXayf7ErXarrMvCAf/view?usp=drive_link" target="_blank" rel="noopener">[Certificate]</a> &bull;
             <a href="https://drive.google.com/file/d/1-67F--LZYl1qI1HEawW7wTMGAfiAPzG3/view?usp=drive_link" target="_blank" rel="noopener">[Relieving Letter]</a>
           </p>
         </div>
 
-        <div class="tl-item">
+        <div class="tl-item reveal">
           <div class="tl-top">
             <h3>Research Intern &mdash; Dept. of CSE, IIT Jammu</h3>
             <span class="tl-date">Jun 2025 &ndash; Jul 2025</span>
           </div>
           <div class="tl-sub">Supervisor: Dr. Yamuna Prasad &bull; Data Collection &amp; Analysis for LLMs (Dogri)</div>
-          <p>Collected and analyzed low-resource Dogri language datasets for Indian-context LLMs and contributed to neural machine translation training, fine-tuning, and evaluation.
+          <p>Collected and analyzed low-resource Dogri language datasets for Indian-context LLMs and contributed to neural translation training, fine-tuning, and evaluation.
             <a href="https://drive.google.com/file/d/1Alfffm1AxstitiXcqkGftTdwFDoeN7K5/view?usp=drive_link" target="_blank" rel="noopener">[Certificate]</a>
           </p>
         </div>
 
-        <div class="tl-item">
+        <div class="tl-item reveal">
           <div class="tl-top">
             <h3>Research Intern &mdash; Dept. of Electrical Engineering, IIT Jammu</h3>
             <span class="tl-date">Jun 2024 &ndash; Jul 2024</span>
@@ -402,9 +419,9 @@
         </div>
       </div>
 
-      <!-- MILESTONE PHOTO GALLERY -->
+      <!-- GALLERY -->
       <div class="gallery-grid">
-        <div class="gallery-card" data-zoomable data-caption="5G Use Case Lab, IIT Jammu — Alongside Faculty &amp; 5G CPE/gNB Testbed Hardware">
+        <div class="gallery-card reveal" data-zoomable data-caption="5G Use Case Lab, IIT Jammu — Alongside Faculty &amp; 5G CPE/gNB Testbed Hardware">
           <img src="assets/iit-jammu-5g-lab-team.jpg" alt="IIT Jammu 5G Use Case Lab Team" />
           <div class="cap">
             <strong>IIT Jammu 5G Use Case Lab</strong>
@@ -412,7 +429,7 @@
           </div>
         </div>
 
-        <div class="gallery-card" data-zoomable data-caption="PINNACLE-2026 (May 6, 2026) — BVCOE Dept. of CSE Dual Gold Medals (Research Excellence &amp; Co-Curricular Excellence)">
+        <div class="gallery-card reveal" data-zoomable data-caption="PINNACLE-2026 (May 6, 2026) — BVCOE Dept. of CSE Dual Gold Medals (Research &amp; Co-Curricular Excellence)">
           <img src="assets/vasu-pinnacle-medals-2026.jpg" alt="PINNACLE 2026 Dual Gold Medals at BVCOE" />
           <div class="cap">
             <strong>PINNACLE-2026 (May 2026, BVCOE)</strong>
@@ -420,7 +437,7 @@
           </div>
         </div>
 
-        <div class="gallery-card" data-zoomable data-caption="B.Tech CSE Graduation (Batch of 2026) — BVCOE, New Delhi | Final CGPA: 9.3 / 10.0">
+        <div class="gallery-card reveal" data-zoomable data-caption="B.Tech CSE Graduation (Batch of 2026) — BVCOE, New Delhi | Final CGPA: 9.3 / 10.0">
           <img src="assets/vasu-graduation-2026.jpg" alt="Vasu Sethi Graduation Batch of 2026" />
           <div class="cap">
             <strong>B.Tech CSE Graduation (2026)</strong>
@@ -432,40 +449,30 @@
   </section>
 
   <!-- PUBLICATIONS & CREDENTIALS -->
-  <section id="publications" class="section section-alt">
+  <section id="credentials" class="section section-alt">
     <div class="container">
-      <div class="section-head">
+      <div class="section-head reveal">
         <div>
-          <div class="section-kicker">Academic Output</div>
-          <h2>Publications &amp; Conference Presentations</h2>
+          <div class="section-kicker">// 04. Publications &amp; Academic Standing</div>
+          <h2>Publications, GATE 2026 &amp; Honors</h2>
         </div>
       </div>
-      <div class="dual-grid">
-        <div class="info-card">
+
+      <div class="dual-grid" style="margin-bottom: 24px;">
+        <div class="info-card reveal">
           <h3>Linguistic Intersections: Dogri Translation in Indian Language Ecology</h3>
           <div class="meta">Accepted for Publication &mdash; Springer LNNS Series (ICDAM-2026 &bull; Top 20%)</div>
           <p>Authors: Vasu Sethi, Jolly Parikh, Yugnanda Malhotra, Kirti Sharma, Shobhana, Mohit Kumar. Investigates English-to-Dogri neural translation across Google T5, mT5, IndicTrans2, and distilled IndicTrans2 with LoRA fine-tuning and ensembling. <a href="https://drive.google.com/file/d/1Alfffm1AxstitiXcqkGftTdwFDoeN7K5/view?usp=drive_link" target="_blank" rel="noopener">[Acceptance Proof]</a></p>
         </div>
-        <div class="info-card">
+        <div class="info-card reveal">
           <h3>Rhythm Revealed: Advancing Accuracy in Heart Monitoring with Photoplethysmography</h3>
           <div class="meta">Paper Presentation &mdash; NCI-TIDE 2025 (MSIT / GGSIPU, New Delhi, Nov 2025)</div>
           <p>Presents a sensor-free, computationally inexpensive heart-rate estimation model extracting Blood Volume Pulse (BVP) and PPG signals from fingertip smartphone video frames. <a href="https://drive.google.com/file/d/1Alfffm1AxstitiXcqkGftTdwFDoeN7K5/view?usp=drive_link" target="_blank" rel="noopener">[Presentation Certificate]</a></p>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section id="credentials" class="section">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <div class="section-kicker">Academic Standing &amp; Recognition</div>
-          <h2>Qualifications, GATE 2026 &amp; Honors</h2>
-        </div>
-      </div>
 
       <div class="qual-grid">
-        <ul class="qual-list">
+        <ul class="qual-list reveal">
           <li class="qual-row">
             <div>
               <strong>GATE 2026 &mdash; Data Science &amp; AI (DA)</strong>
@@ -503,8 +510,8 @@
           </li>
         </ul>
 
-        <div class="ach-card">
-          <h3 style="color: var(--navy); margin-bottom: 10px; font-size: 1.05rem;">Honors, Awards &amp; Workshops</h3>
+        <div class="ach-card reveal">
+          <h3>Honors, Awards &amp; Workshops</h3>
           <ul>
             <li><strong>Research Excellence Award (May 2026, BVCOE):</strong> Awarded for the accepted Springer LNNS research publication (PINNACLE-2026 Gold Medal).</li>
             <li><strong>Co-Curricular Excellence Award (May 2026, BVCOE):</strong> Awarded for co-curricular achievements during B.Tech (PINNACLE-2026 Gold Medal).</li>
@@ -519,10 +526,158 @@
     </div>
   </section>
 
+  <!-- DIRECT EMAIL & MEETING SCHEDULER HUB -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-kicker">// 05. Direct Outreach &amp; Scheduling</div>
+          <h2>Reach Out or Schedule a Meeting</h2>
+        </div>
+        <p class="section-desc">Send an inquiry straight to Vasu&rsquo;s inbox or request a 1-on-1 interview/demo slot&mdash;Vasu receives your request in Gmail and replies directly to confirm.</p>
+      </div>
+
+      <div class="connect-grid">
+        <div class="connect-info reveal">
+          <h3>How Booking &amp; Email Work</h3>
+          <p>Designed for recruiters, hiring managers, and research collaborators to connect without friction:</p>
+          <div class="connect-step">
+            <span class="step-num">1</span>
+            <div><strong>Direct Inbox Delivery:</strong> Messages and meeting requests go straight to <code>vasusethi882004@gmail.com</code> with your email set as <em>Reply-To</em>.</div>
+          </div>
+          <div class="connect-step">
+            <span class="step-num">2</span>
+            <div><strong>Calendar Hold Option:</strong> After submitting a meeting slot, download an instant tentative <code>.ics</code> calendar file for your calendar.</div>
+          </div>
+          <div class="connect-step">
+            <span class="step-num">3</span>
+            <div><strong>Email Confirmation:</strong> Vasu replies directly from his Gmail inbox to confirm the slot and share the Google Meet / call details.</div>
+          </div>
+          <div style="margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 0.86rem;">
+            <strong>Direct Contact:</strong><br />
+            Email: <a href="mailto:vasusethi882004@gmail.com">vasusethi882004@gmail.com</a><br />
+            Phone: +91-9070862806 (IST / UTC+05:30)
+          </div>
+        </div>
+
+        <div class="connect-form-card reveal">
+          <div class="tab-switch">
+            <button type="button" class="tab-btn active" data-target="pane-email">Send Direct Email</button>
+            <button type="button" class="tab-btn" data-target="pane-meeting">Schedule a Meeting</button>
+          </div>
+
+          <!-- TAB 1: DIRECT EMAIL -->
+          <div id="pane-email" class="form-pane active">
+            <form id="email-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="msg-name">Your Name *</label>
+                  <input id="msg-name" type="text" placeholder="e.g. Ananya Sharma" required />
+                </div>
+                <div class="form-group">
+                  <label for="msg-email">Your Email (for reply) *</label>
+                  <input id="msg-email" type="email" placeholder="recruiter@company.com" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="msg-org">Company / Organization</label>
+                  <input id="msg-org" type="text" placeholder="e.g. Amazon / HCL / IIT" />
+                </div>
+                <div class="form-group">
+                  <label for="msg-subject">Subject *</label>
+                  <input id="msg-subject" type="text" placeholder="e.g. 6-Month Internship Opportunity" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="msg-body">Message *</label>
+                <textarea id="msg-body" rows="4" placeholder="Share role details, interview timeline, or questions..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%;">Send Email to Vasu&rsquo;s Inbox</button>
+              <div id="email-status" class="form-status"></div>
+            </form>
+          </div>
+
+          <!-- TAB 2: SCHEDULE MEETING -->
+          <div id="pane-meeting" class="form-pane">
+            <form id="meeting-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="meet-name">Your Name *</label>
+                  <input id="meet-name" type="text" placeholder="e.g. Hiring Manager / Lead" required />
+                </div>
+                <div class="form-group">
+                  <label for="meet-email">Your Email (for confirmation) *</label>
+                  <input id="meet-email" type="email" placeholder="name@company.com" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="meet-purpose">Meeting Purpose *</label>
+                  <select id="meet-purpose">
+                    <option value="Internship / Role Interview">Internship / Role Interview</option>
+                    <option value="Technical Project Discussion">Technical Project Discussion</option>
+                    <option value="5G / XR / XAI Live Demo">5G / XR / XAI Live Demo</option>
+                    <option value="Research Collaboration">Research Collaboration</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="meet-date">Preferred Date *</label>
+                  <input id="meet-date" type="date" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label>Preferred Time Slot (IST / UTC+05:30)</label>
+                <input id="meet-slot" type="hidden" value="11:30" />
+                <div class="slot-grid">
+                  <button type="button" class="slot-pill" data-slot="10:00">10:00 AM</button>
+                  <button type="button" class="slot-pill active" data-slot="11:30">11:30 AM</button>
+                  <button type="button" class="slot-pill" data-slot="14:30">02:30 PM</button>
+                  <button type="button" class="slot-pill" data-slot="16:00">04:00 PM</button>
+                  <button type="button" class="slot-pill" data-slot="18:00">06:00 PM</button>
+                  <button type="button" class="slot-pill" data-slot="19:30">07:30 PM</button>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="meet-duration">Duration</label>
+                  <select id="meet-duration">
+                    <option value="15">15 Minutes</option>
+                    <option value="30" selected>30 Minutes</option>
+                    <option value="45">45 Minutes</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="meet-mode">Preferred Mode</label>
+                  <select id="meet-mode">
+                    <option value="Google Meet / Video Call">Google Meet / Video Call</option>
+                    <option value="Phone Call (+91-9070862806)">Phone Call (+91-9070862806)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="meet-notes">Agenda / Notes (Optional)</label>
+                <input id="meet-notes" type="text" placeholder="e.g. Amazon 6-month SDE/Applied AI internship screening" />
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;">Request Meeting &amp; Email Vasu</button>
+              <div id="meeting-status" class="form-status"></div>
+              <div id="calendar-helper"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- VERIFIED DOCUMENTS VAULT -->
   <section id="vault" class="section section-alt">
     <div class="container">
-      <div class="vault-box">
+      <div class="vault-box reveal">
         <div>
           <h2>Verified Credentials &amp; Resume Downloads</h2>
           <p>
@@ -552,7 +707,8 @@
 
   <footer>
     <div class="container">
-      Vasu Sethi &bull; +91-9070862806 &bull; vasusethi882004@gmail.com &bull;
+      Vasu Sethi &bull; B.Tech CSE &rsquo;26 (9.3 CGPA) &bull; +91-9070862806 &bull;
+      <a href="mailto:vasusethi882004@gmail.com">vasusethi882004@gmail.com</a> &bull;
       <a href="https://github.com/vasu-sethi" target="_blank" rel="noopener">GitHub</a> &bull;
       <a href="https://www.linkedin.com/in/vasu-sethi-83b876309/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
